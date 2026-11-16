@@ -1,0 +1,13 @@
+category,count,file_url
+AsphaltDamageSet,2,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/AsphaltDamageSet.csv
+CardboardSet,1,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/CardboardSet.csv
+ColdCutsSet,2,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/ColdCutsSet.csv
+CookieSet,3,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/CookieSet.csv
+Foliage,8,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/Foliage.csv
+FoodCrossSectionSet,5,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/FoodCrossSectionSet.csv
+GraffitiSet,1,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/GraffitiSet.csv
+LeafSet,30,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/LeafSet.csv
+PineNeedles,1,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/PineNeedles.csv
+ScrewSet,1,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/ScrewSet.csv
+ShellSet,1,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/ShellSet.csv
+Tape,6,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/Tape.csv

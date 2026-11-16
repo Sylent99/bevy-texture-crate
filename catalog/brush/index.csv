@@ -1,0 +1,3 @@
+category,count,file_url
+RockBrush,1,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/brush/RockBrush.csv
+WrinklesBrush,4,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/brush/WrinklesBrush.csv

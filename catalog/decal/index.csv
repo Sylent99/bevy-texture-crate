@@ -1,0 +1,9 @@
+category,count,file_url
+AsphaltDamage,1,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/decal/AsphaltDamage.csv
+ChewingGum,2,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/decal/ChewingGum.csv
+Door,2,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/decal/Door.csv
+Leaking,39,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/decal/Leaking.csv
+ManholeCover,11,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/decal/ManholeCover.csv
+PavingEdge,2,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/decal/PavingEdge.csv
+RoadLines,69,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/decal/RoadLines.csv
+TireTracks,1,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/decal/TireTracks.csv
