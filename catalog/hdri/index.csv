@@ -5,5 +5,5 @@ EveningEnvironmentHDRI,5,https://raw.githubusercontent.com/Sylent99/bevy-texture
 EveningSkyHDRI,98,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/hdri/EveningSkyHDRI.csv
 IndoorEnvironmentHDRI,23,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/hdri/IndoorEnvironmentHDRI.csv
 MorningSkyHDRI,28,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/hdri/MorningSkyHDRI.csv
-NightEnvironmentHDRI,10,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/hdri/NightEnvironmentHDRI.csv
+NightEnvironmentHDRI,11,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/hdri/NightEnvironmentHDRI.csv
 NightSkyHDRI,17,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/hdri/NightSkyHDRI.csv

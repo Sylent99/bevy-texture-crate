@@ -52,7 +52,7 @@ PaintedWood,17,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/mai
 Painting,1,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/Painting.csv
 Paper,6,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/Paper.csv
 Pathway,4,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/Pathway.csv
-PavingStones,156,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/PavingStones.csv
+PavingStones,157,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/PavingStones.csv
 PaymentCard,3,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/PaymentCard.csv
 Pipe,4,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/Pipe.csv
 Pizza,4,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/Pizza.csv
@@ -90,7 +90,7 @@ Travertine,14,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main
 TreeEnd,5,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/TreeEnd.csv
 Wallpaper,6,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/Wallpaper.csv
 Wicker,19,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/Wicker.csv
-Wood,102,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/Wood.csv
+Wood,105,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/Wood.csv
 WoodChips,3,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/WoodChips.csv
 WoodFloor,74,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/WoodFloor.csv
 WoodSiding,13,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/WoodSiding.csv

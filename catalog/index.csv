@@ -3,9 +3,9 @@ type,categories,assets,index_url
 atlas,12,61,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/atlas/index.csv
 brush,2,5,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/brush/index.csv
 decal,8,127,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/decal/index.csv
-hdri,8,439,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/hdri/index.csv
+hdri,8,440,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/hdri/index.csv
 hdri-element,1,4,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/hdri-element/index.csv
-material,95,2042,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/index.csv
+material,95,2046,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/material/index.csv
 plain-image,1,9,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/plain-image/index.csv
 substance,82,211,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/substance/index.csv
 terrain,1,5,https://raw.githubusercontent.com/Sylent99/bevy-texture-crate/main/catalog/terrain/index.csv
